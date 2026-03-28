@@ -1,0 +1,11 @@
+[package]
+name = "ppcs"
+version = "0.1.0"
+edition = "2021"
+description = "PPCS P2P protocol library for CS2 Network cameras"
+
+[dependencies]
+anyhow = "1"
+byteorder = "1"
+log = "0.4"
+tokio = { version = "1", features = ["net", "sync", "time", "rt", "macros"] }

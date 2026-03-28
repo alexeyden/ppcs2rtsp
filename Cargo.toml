@@ -1,0 +1,3 @@
+[workspace]
+members = ["ppcs", "ppcs-proxy"]
+resolver = "2"
